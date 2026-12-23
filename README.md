@@ -139,3 +139,12 @@ After doing some work with the AI Agent, when you see a browser error, or any ot
 Please analyze the logs in the `logs` folder and provide insights on how to fix the issues.
 ```
 
+## AI agent skill
+
+This repo has an [agent skill](https://agentskills.io) that teaches coding agents how to use the package: [`skills/vite-dev-logs`](skills/vite-dev-logs/SKILL.md). Install it with the [GitHub CLI](https://cli.github.com) (v2.90.0 or later):
+
+```bash
+gh skill install ChenPeleg/vite-dev-logs vite-dev-logs
+```
+
+Or copy the folder into your project's `.claude/skills/` (Claude Code) or `.agents/skills/` directory.

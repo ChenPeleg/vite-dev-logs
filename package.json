@@ -16,7 +16,8 @@
     "src/**/*",
     "dist/**/*",
     "dist",
-    "*.d.ts"
+    "*.d.ts",
+    "skills/**/*"
   ],
   "main": "./dist/index.js",
   "exports": {
